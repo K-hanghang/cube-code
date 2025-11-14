@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"itm_demo\startup_stm32f411xe.o"
+"itm_demo\main.o"
+"itm_demo\gpio.o"
+"itm_demo\usart.o"
+"itm_demo\stm32f4xx_it.o"
+"itm_demo\stm32f4xx_hal_msp.o"
+"itm_demo\stm32f4xx_hal_tim.o"
+"itm_demo\stm32f4xx_hal_tim_ex.o"
+"itm_demo\stm32f4xx_hal_uart.o"
+"itm_demo\stm32f4xx_hal_rcc.o"
+"itm_demo\stm32f4xx_hal_rcc_ex.o"
+"itm_demo\stm32f4xx_hal_flash.o"
+"itm_demo\stm32f4xx_hal_flash_ex.o"
+"itm_demo\stm32f4xx_hal_flash_ramfunc.o"
+"itm_demo\stm32f4xx_hal_gpio.o"
+"itm_demo\stm32f4xx_hal_dma_ex.o"
+"itm_demo\stm32f4xx_hal_dma.o"
+"itm_demo\stm32f4xx_hal_pwr.o"
+"itm_demo\stm32f4xx_hal_pwr_ex.o"
+"itm_demo\stm32f4xx_hal_cortex.o"
+"itm_demo\stm32f4xx_hal.o"
+"itm_demo\stm32f4xx_hal_exti.o"
+"itm_demo\system_stm32f4xx.o"
+--library_type=microlib --strict --scatter "ITM_Demo\ITM_Demo.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ITM_Demo.map" -o ITM_Demo\ITM_Demo.axf
