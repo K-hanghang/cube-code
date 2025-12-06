@@ -1,0 +1,20 @@
+T5614 001:815.785   SEGGER J-Link V6.98 Log File
+T5614 001:816.550   DLL Compiled: Mar  2 2021 15:48:59
+T5614 001:816.565   Logging started @ 2025-12-06 03:46
+T5614 001:816.579 - 1816.585ms
+T5614 001:816.853 JLINK_SetWarnOutHandler(...)
+T5614 001:817.095 - 0.248ms
+T5614 001:817.111 JLINK_OpenEx(...)
+T5614 001:819.554   
+  ***** Error: 
+T5614 001:819.596   Cannot connect to J-Link.
+T5614 001:845.970 - 28.889ms returns "Cannot connect to J-Link."
+T5614 001:847.163 
+  ***** 
+T5614 001:847.201 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T5614 001:847.224 JLINK_GetHardwareVersion()
+T5614 001:877.585 - 30.404ms
+T5614 003:306.296 JLINK_Close()
+T5614 003:306.464 - 0.182ms
+T5614 003:306.670   
+T5614 003:306.684   Closed
